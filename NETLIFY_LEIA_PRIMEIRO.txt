@@ -1,0 +1,41 @@
+ICANT — PACOTE PREPARADO PARA NETLIFY
+
+ESTE ZIP JÁ ESTÁ COM:
+- app/ e package.json na raiz do ZIP;
+- netlify.toml na raiz, forçando o diretório correto;
+- Build command: npm run build;
+- Publish directory: .next;
+- Node.js 22.16.0;
+- correção do ícone Instagram que quebrava o build.
+
+COMO PUBLICAR:
+1. Apague os arquivos antigos do repositório GitHub ou crie um repositório novo.
+2. Extraia este ZIP.
+3. Envie TODOS os arquivos que estão dentro da pasta extraída para a raiz do GitHub.
+4. Na primeira tela do GitHub devem aparecer: app, components, public, package.json e netlify.toml.
+5. No Netlify: Add new project > Import an existing project > GitHub > selecione o repositório.
+6. Não altere Base directory, Build command nem Publish directory. O netlify.toml já controla isso.
+7. Adicione as variáveis de ambiente em Project configuration > Environment variables.
+8. Clique em Deploy.
+
+NÃO ENVIE O ZIP FECHADO PARA O REPOSITÓRIO.
+NÃO COLOQUE OS ARQUIVOS DENTRO DE UMA SUBPASTA.
+NÃO USE "app" OU "components" COMO BASE DIRECTORY.
+
+VARIÁVEIS NECESSÁRIAS:
+NEXT_PUBLIC_FIREBASE_API_KEY
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+NEXT_PUBLIC_FIREBASE_PROJECT_ID
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+NEXT_PUBLIC_FIREBASE_APP_ID
+FIREBASE_ADMIN_PROJECT_ID
+FIREBASE_ADMIN_CLIENT_EMAIL
+FIREBASE_ADMIN_PRIVATE_KEY
+ADMIN_EMAIL
+GMAIL_USER
+GMAIL_APP_PASSWORD
+IMPORT_ALLOWED_HOSTS
+MERCADO_PAGO_ACCESS_TOKEN (opcional até configurar pagamentos)
+
+Painel ADM: /admin

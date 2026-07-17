@@ -1,0 +1,17 @@
+ICANT COMMERCE STUDIO
+
+1. Extraia o ZIP.
+2. Abra a pasta no VS Code.
+3. Execute: npm install
+4. Copie .env.example para .env.local
+5. Configure Firebase e Gmail.
+6. Execute: npm run dev
+7. Abra http://localhost:3000
+8. Leia README.md antes de publicar.
+
+Painel: /admin
+Editor visual: /admin/editor
+Produtos: /admin/produtos
+Encomendas: /admin/encomendas
+Importador: /admin/importar
+Configuração completa: /admin/configuracoes
